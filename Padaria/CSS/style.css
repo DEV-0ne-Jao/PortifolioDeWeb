@@ -1,0 +1,271 @@
+/*Soli Deo Gloria*/
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: wheat;
+    position: relative;
+    z-index: 0;
+
+    display: flex;
+    flex-direction: column;
+  }
+  img {
+    border-radius: 10px;  
+  }
+  textarea{
+    resize: none;
+  }
+  header {
+    border-bottom: 1px solid #d2b48c;
+    width: 100%;
+    height: 20%;
+    box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    flex-direction: column;
+
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    position: fixed;
+  }
+  nav {
+    display: flex;
+    gap: 5%;
+    width: 100%;
+    height: auto;
+    align-items: center;
+    background-color: rgba(255, 213, 165, 1);
+    display: flex;
+    
+  }
+  a {
+    padding: 20px;
+    opacity: 1;
+    border-radius: 10px;
+    font-family: sans-serif;
+    text-decoration: none;
+    background-color: rgb(240, 192, 121);
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+    box-shadow: 0px 0px 8px 2px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  a:hover {
+    background-color: rgb(255, 213, 165);
+    transform: scale(1.07);
+  }
+
+  .index {
+    background-color: rgb(255, 115, 115);
+    border-color: rgb(255, 255, 159);
+    border-style: solid;
+  }
+  .index:hover {
+    background-color: rgb(255, 26, 26);
+    border-color: rgb(255, 255, 0);
+    transform: scale(1.07);
+  }
+
+  .logo {
+
+    background-position: center;
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    justify-content: flex-end;
+
+    background-image: url("../Imagens/Tuti\ Gusti\ Fundo.png");
+    background-position: center;
+    background-size: cover;
+
+    width: 100%;
+    height: 40%;
+    margin: 0 auto;
+    
+  }
+  div img.texto {
+    width:45%;
+    text-align: center;
+      box-shadow: 5px 12px 30px rgba(0, 0, 0, 0.2);
+  }
+  .fundo {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -2;
+    background-image: url("../Imagens/simples.jpg");
+    opacity: 0.3;
+    background-position: center;
+
+
+    display: flex;
+    justify-content: center;
+  }
+
+  .item {
+    border-radius: 10px;
+    height: 20vh;
+    width: 20vw;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: row;
+    transition: all 0.3s ease;
+  }
+  .item:hover {
+    transform:scaleX(1.1);
+  }
+  .backgroundMenu {
+    background-image: url("../Imagens/logo.png");
+    background-color: rgba(255, 255, 255, 0.6);
+
+    background-position: center;
+    width: auto;
+    height: 10%;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  .FundoLevementeEscuro {
+    background-color: rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    align-items:center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    width: 90%;
+    height: 90%;
+  }
+  .FundoEscurecido {
+    background-color: rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    width: 90%;
+    height: 90%;
+
+    align-items: center;
+  }
+  #produtos {
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(0, 0, 0, 0.1);
+    justify-content: space-between;
+
+    padding: 20px;
+
+
+    height: 90%;
+    width: 90%;
+  }
+  #produtos:first-child {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+  #produtos:last-child {  
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  #fundo{
+    z-index: 10;
+    background-color: wheat;
+    width: 80%;
+    height: 100%;
+    border-radius: 20px;
+    opacity: 1;
+
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+
+  }
+  .contato-container {
+    display: flex;
+  
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  
+  .info-contato {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 25px;
+    width: 300px;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .formulario-contato {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .formulario-contato button {
+    background-color: rgba(255, 164, 44, 1);
+    padding: 10px;
+  
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+
+  /*Parte do dropdown*/
+
+  .dropdown {
+    float: left;
+    overflow: hidden;
+  }
+  
+  .dropdown .dropbtn {
+    font-size: inherit;  
+    border: none;
+
+    padding: 20px;
+    opacity: 1;
+    border-radius: 10px;
+    font-family: sans-serif;
+    text-decoration: none;
+    background-color: rgb(240, 192, 121);
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+    transition: all 0.3s ease;
+  }
+  
+  .navbar a:hover, .dropdown:hover .dropbtn {
+    background-color: rgb(255, 185, 110);
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #00000007;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.25);
+    z-index: 1;
+    border-radius: 10px;
+  }
+  
+  .dropdown-content a {
+    float: none;
+    color: black;
+    text-decoration: none;
+    display: flex;
+    text-align: left;
+    box-shadow: none;
+  }
+  
+  .dropdown-content a:hover {
+    border-radius: 10px;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }

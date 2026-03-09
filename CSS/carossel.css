@@ -1,0 +1,44 @@
+/*Soli Deo Gloria*/
+
+:root {
+    --tamanho: 20vw;
+}
+#carossel {
+    margin: 2%;
+    margin-top: 0%;
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    width: 96%;
+    height: var(--tamanho);
+    border-radius: 10px;
+}
+#carossel::-webkit-scrollbar {
+    display: none;
+}
+#grupo-carossel {
+    display: flex;
+    height: 100%;
+    gap: 10px;
+    animation-timing-function: linear;
+    animation-duration: 10s;
+    animation-name: girar;
+    animation-iteration-count: infinite;
+}
+#elemento-carossel {
+    height: 100%;
+    width: var(--tamanho);
+    background-color: aquamarine;
+    border-radius: 7px;
+    text-align: center;
+    align-items: center;
+}
+#elemento-carossel img{
+    border-radius: 7px;
+    height: 100%;
+    width: var(--tamanho);
+}
+@keyframes girar {
+    from {translate: 0%;}
+    to {translate: -101%}
+}

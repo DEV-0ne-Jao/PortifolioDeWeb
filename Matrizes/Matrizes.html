@@ -1,0 +1,97 @@
+<!--Soli Deo Gloria-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../CSS/ModoClaro.css" id="EstiloPagina">
+</head>
+
+<body onload="TipoHref(2)">
+    <nav>
+
+        <button id="btnMudarModo">Mudar para modo escuro</button>
+        <a href="../index.html">Index</a>
+        <a href="Matrizes.html">Matrizes</a>
+        <a href="../Padaria/HTML/Index.html">Padaria</a>
+        <a href="../Game/index.html">Game</a>
+
+    </nav>
+    <main>
+        <div class="maine" style="display: flex;">
+            <div class="funcoes">
+                <p>Total de linhas da Matriz</p>
+                <input type="number" id="linha">
+                <p>Total de colunas da Matriz</p>
+                <input type="number" id="coluna">
+                <br>
+                <button onclick="gerarNovaMatriz()">Gerar nova Matriz</button><br>
+
+                <p>Adicionar número a matriz</p>
+                <input type="number" id="numero">
+
+                <button onclick="colocarValoresMatriz()" id="colocarValores"> colocar valores na matriz</button><br>
+
+                <!--Começo do código feito pelo Chat GPT-->
+                <script>
+                    const campo = document.getElementById("numero");
+                    const botao = document.getElementById("colocarValores");
+
+                    campo.addEventListener("keydown", function (event) {
+                        if (event.key === "Enter") {
+                            event.preventDefault(); // evita comportamento padrão (como envio de formulário)
+                            botao.click(); // aciona o clique do botão
+                        }
+                    });
+                </script>
+                <!--Fim do código feito pelo Chat GPT-->
+
+
+                <br>
+                <br>
+
+                <button onclick="transporMatriz()">Transpor Matriz</button><br>
+
+                <br>
+                <br>
+                <br>
+
+                <p>Somar ou subtrair número a matriz</p>
+                <input type="number" id="someNumero">
+                <button onclick="somarNumero()">Somar ou subtrair</button>
+                <br>
+                <p>Multiplicar número a matriz</p>
+                <input type="number" id="multNumero">
+                <button onclick="multiplicarNumero()">Multiplicar</button>
+                <br>
+                <p>Dividir número a matriz</p>
+                <input type="number" id="divisorNumero">
+                <button onclick="dividirNumero()">Dividir</button>
+
+            </div>
+            <div class="tabela-matriz">
+                <table id="tabela">
+                    <tr>
+                        <td>Aqui é onde aparecerá a matriz, inicialmente quando
+                            você criar a matriz, por padrão seus valores são nulos
+                            até você adicionar novos valores nela</td>
+                    </tr>
+                </table>
+                <br>
+                <button id="colorMatriz"> Mudar para modo colorido</button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <h1>Soli Deo Gloria!</h1>
+    </footer>
+</body>
+
+</html>
+<script src="Matrizes.js"></script>
+<script src="../AlternadorModos.js"></script>

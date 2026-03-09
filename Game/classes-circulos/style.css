@@ -1,0 +1,10 @@
+/*Soli Deo Gloria*/
+
+canvas {
+    position: absolute;
+    top: 0px;
+    z-index: -1;
+}
+body {
+    margin: 0;
+}

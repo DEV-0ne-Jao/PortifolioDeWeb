@@ -1,0 +1,44 @@
+/*Soli Deo Gloria*/
+body {
+    background-image: url(../Imagens/Games.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.center {
+    background-image: linear-gradient(to right, rgba(0,0,0, 0.6), rgba(255, 255, 255, 0.6));
+    width: 80%;
+    height: fit-content;
+    border-radius: 10px;
+}
+
+.center {
+    background-image: linear-gradient(to right, rgba(0,0,0, 0.6), rgba(255, 255, 255, 0.6));
+    width: 80%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10px;
+}
+.center h1:first-child {
+    background-image: linear-gradient(to right, rgba(255, 0, 0, 0.8), rgba(255, 255, 0, 0.8));
+    width: fit-content;
+    align-self: center;
+    border-radius: 10px;
+    padding: 10px;
+    background-repeat: no-repeat;
+}
+.center .links {
+    display: flex;
+    justify-content:space-evenly;
+}
+.center .links a {
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+}
